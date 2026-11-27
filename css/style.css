@@ -231,3 +231,7 @@ section { padding: 96px 0; }
 
 /* nav simple de las páginas legales */
 .legal-nav { display: flex !important; position: static !important; flex-direction: row !important; background: none !important; border: 0 !important; padding: 0 !important; }
+
+.social { display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; font-size: .88rem; font-weight: 500; color: var(--text); background: var(--surface); border: 1px solid var(--border); padding: 9px 16px; border-radius: 99px; transition: border-color .2s, background .2s; }
+.social:hover { border-color: var(--border-h); background: var(--surface2); color: #fff; }
+.social svg { color: #4c8dff; }
