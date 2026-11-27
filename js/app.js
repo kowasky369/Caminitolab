@@ -21,11 +21,17 @@ window.addEventListener('scroll', () => {
   document.querySelector('.header').style.boxShadow = window.scrollY > 20 ? '0 4px 30px rgba(0,0,0,.4)' : '';
 });
 
-// Form submit placeholder
+// Formulario: abre WhatsApp con el mensaje listo (el sitio es estático, no tiene servidor de correo)
 document.getElementById('contactForm')?.addEventListener('submit', function(e) {
   e.preventDefault();
-  const btn = this.querySelector('button[type="submit"]');
-  btn.textContent = '✓ Mensaje enviado';
-  btn.style.background = '#34d399';
-  setTimeout(() => { btn.textContent = 'Enviar mensaje →'; btn.style.background = ''; this.reset(); }, 3500);
+  const v = id => (document.getElementById(id)?.value || '').trim();
+  const lines = [
+    'Hola Caminito Lab, quiero información.',
+    'Nombre: ' + v('f-nombre'),
+    'Correo: ' + v('f-correo'),
+    v('f-empresa') ? 'Empresa: ' + v('f-empresa') : '',
+    v('f-servicio') ? 'Servicio: ' + v('f-servicio') : '',
+    v('f-mensaje') ? 'Mensaje: ' + v('f-mensaje') : ''
+  ].filter(Boolean).join('\n');
+  window.open('https://wa.me/573504561857?text=' + encodeURIComponent(lines), '_blank', 'noopener');
 });
