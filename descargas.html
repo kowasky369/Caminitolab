@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Descargas | Caminito Lab</title>
+<meta name="description" content="Descarga las apps de Jinndo Radio, Jinndo Social y BiConnect para Android.">
+<meta name="theme-color" content="#060d1b">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+/* Solo para esta página; usa las variables de style.css */
+.dl-hero{position:relative;padding:96px 0 24px;text-align:center;overflow:hidden}
+.dl-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 50% 0%,rgba(59,158,255,.16),transparent 70%)}
+.dl-hero .wrap{position:relative;max-width:760px}
+.dl-hero h1{font-size:clamp(2rem,4.6vw,3.2rem);margin:8px 0 16px}
+.dl-hero p{font-size:1.08rem}
+.dl-section{padding:48px 0 88px}
+.dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.dl-card .btn{width:100%}
+.dl-card .product-desc{flex:1}
+.dl-actions{display:grid;gap:12px;margin-top:22px}
+.dl-extra{font-size:.84rem;text-align:center;margin:0}
+.btn[aria-disabled="true"]{pointer-events:none;opacity:.6}
+.dl-how{background:var(--bg2);border-block:1px solid var(--border);padding:72px 0}
+.dl-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none}
+.dl-step{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px}
+.dl-step b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;margin-bottom:14px;font:800 1rem 'Syne',sans-serif;color:var(--accent);background:rgba(59,158,255,.1);border:1px solid rgba(59,158,255,.25)}
+.dl-step strong{display:block;color:#fff;margin-bottom:4px}
+.dl-step p{font-size:.92rem;margin:0}
+.dl-note{text-align:center;font-size:.88rem;margin-top:28px}
+@media(max-width:960px){.dl-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.dl-grid,.dl-steps{grid-template-columns:1fr}.dl-hero{padding:64px 0 16px}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+</svg>
+
+<header class="header" id="top">
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo-link" aria-label="Caminito Lab">
+      <span class="logo-badge"><img src="assets/logo.jpg" alt=""></span>
+      <span class="logo-text">Caminito <span>Lab</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html#nosotros">Nosotros</a>
+      <a href="index.html#servicios">Servicios</a>
+      <a href="index.html#productos">Productos</a>
+      <a href="index.html#clientes">Clientes</a>
+      <a href="index.html#contacto" class="nav-cta">Contáctanos</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="dl-hero">
+  <div class="wrap">
+    <span class="section-label">Descargas</span>
+    <h1>Descarga nuestras <span class="accent">apps</span></h1>
+    <p>Aplicaciones para Android. Toca Descargar y sigue los pasos de instalación que aparecen más abajo.</p>
+  </div>
+</section>
+
+<section class="dl-section">
+  <div class="wrap">
+    <div class="dl-grid" id="apps"></div>
+    <noscript><p class="dl-note">Activa JavaScript para ver los enlaces de descarga.</p></noscript>
+  </div>
+</section>
+
+<section class="dl-how">
+  <div class="wrap">
+    <div class="section-header" style="margin-bottom:40px">
+      <span class="section-label">Instalación</span>
+      <h2>Cómo instalar la app</h2>
+    </div>
+    <ol class="dl-steps">
+      <li class="dl-step"><b>1</b><strong>Descarga el archivo</strong><p>Toca el botón Descargar de la app que quieres. El archivo termina en .apk.</p></li>
+      <li class="dl-step"><b>2</b><strong>Ábrelo</strong><p>Búscalo en las notificaciones del teléfono o en la carpeta Descargas y tócalo.</p></li>
+      <li class="dl-step"><b>3</b><strong>Permite la instalación</strong><p>Si Android lo pide, activa instalar apps desde este navegador y vuelve a abrir el archivo.</p></li>
+    </ol>
+    <p class="dl-note">Estas apps se instalan desde un archivo APK y solo funcionan en teléfonos Android.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo-link"><span class="logo-badge"><img src="assets/logo.jpg" alt=""></span><span class="logo-text">Caminito <span>Lab</span></span></a>
+      <p>Tecnología colombiana para empresas que crecen.</p>
+      <a class="social" href="https://www.facebook.com/caminitolabdisenoymarketing/" target="_blank" rel="noopener" aria-label="Facebook de Caminito Lab"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg><span>Síguenos en Facebook</span></a>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col"><strong>Servicios</strong><a href="index.html#servicios">UI/UX Design</a><a href="index.html#servicios">Desarrollo Web</a><a href="index.html#servicios">Apps Móviles</a><a href="index.html#servicios">Cloud Computing</a><a href="index.html#servicios">Ciberseguridad</a></div>
+      <div class="footer-col"><strong>Productos</strong><a href="index.html#productos">BiConnect</a><a href="index.html#productos">Zeus Investigation</a><a href="index.html#productos">Jinndo Broadcast</a><a href="descargas.html">Descargas</a></div>
+      <div class="footer-col"><strong>Legal</strong><a href="biconnect/privacidad.html">Privacidad</a><a href="biconnect/terminos.html">Términos de uso</a><a href="biconnect/gdpr.html">GDPR</a><a href="biconnect/cookies.html">Cookies</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Caminito Lab. Todos los derechos reservados. · Prado, Tolima, Colombia</p></div>
+</footer>
+
+<a href="https://wa.me/573504561857" target="_blank" rel="noopener" class="whatsapp-btn" aria-label="Contactar por WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.136.564 4.136 1.527 5.877L.057 23.882a.5.5 0 0 0 .607.607l6.005-1.47A11.955 11.955 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.955 9.955 0 0 1-5.192-1.452l-.37-.22-3.566.872.888-3.567-.24-.38A9.957 9.957 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+  <span>¿Hablamos?</span>
+</a>
+
+<script>
+/* ============================================================
+   EDITA SOLO ESTA LISTA. Una app por bloque { }.
+   url: enlace de descarga del APK (GitHub Releases), formato:
+        https://github.com/USUARIO/REPO/releases/download/v1.0/archivo.apk
+        Si url está vacía, el botón sale como "Próximamente".
+   icono: mic, globe o heart.   rosa: true para el estilo rosado de BiConnect.
+   extra: enlace opcional bajo el botón { texto, href }.
+   ============================================================ */
+const APPS = [
+  { nombre: "Jinndo Radio",  icono: "mic",   desc: "La radio que conecta contigo, ahora en tu celular.", url: "https://github.com/kowasky369/Caminitolab/releases/download/v1.0/jinndo-radio.apk" },
+  { nombre: "Jinndo Social", icono: "globe", desc: "La red social de Jinndo: conecta, comparte y conversa con tu comunidad.", url: "https://github.com/kowasky369/Caminitolab/releases/download/v1.0/jinndo-social.apk" },
+  { nombre: "BiConnect",     icono: "heart", rosa: true, desc: "App de citas para la comunidad bisexual, con match por afinidad y chat en tiempo real. Versión de pruebas.", url: "https://github.com/kowasky369/Caminitolab/releases/download/v1.0/biconnect.apk",
+    extra: { texto: "Política de privacidad", href: "biconnect/privacidad.html" } }
+];
+
+const cont = document.getElementById("apps");
+APPS.forEach(a => {
+  const card = document.createElement("article");
+  card.className = "product-card dl-card" + (a.rosa ? " product-bi" : "");
+  card.innerHTML =
+    '<div class="product-header"><div class="product-logo"><svg class="ico"><use href="#i-' + a.icono + '"/></svg></div>' +
+    '<div class="product-tag' + (a.rosa ? ' product-tag--pink' : '') + '">Android · APK</div></div>' +
+    '<h3></h3><p class="product-desc"></p><div class="dl-actions"></div>';
+  card.querySelector("h3").textContent = a.nombre;
+  card.querySelector(".product-desc").textContent = a.desc;
+  const acc = card.querySelector(".dl-actions");
+  const b = document.createElement("a");
+  if (a.url) {
+    b.className = "btn btn-primary"; b.href = a.url; b.setAttribute("download", "");
+    b.setAttribute("aria-label", "Descargar " + a.nombre);
+    b.innerHTML = '<svg class="ico"><use href="#i-download"/></svg> Descargar';
+  } else {
+    b.className = "btn btn-ghost"; b.setAttribute("aria-disabled", "true"); b.textContent = "Próximamente";
+  }
+  acc.append(b);
+  if (a.extra) {
+    const p = document.createElement("p"); p.className = "dl-extra";
+    const l = document.createElement("a"); l.href = a.extra.href; l.textContent = a.extra.texto;
+    p.append(l); acc.append(p);
+  }
+  cont.append(card);
+});
+</script>
+<script src="js/app.js"></script>
+</body>
+</html>
