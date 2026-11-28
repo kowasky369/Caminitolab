@@ -123,7 +123,7 @@
    ============================================================ */
 const APPS = [
   { nombre: "Jinndo Radio",  icono: "mic",   desc: "La radio que conecta contigo, ahora en tu celular.", url: "https://github.com/kowasky369/Caminitolab/releases/download/v1.0/jinndo-radio.apk" },
-  { nombre: "Jinndo Social", icono: "globe", desc: "La red social de Jinndo: conecta, comparte y conversa con tu comunidad.", url: "https://github.com/kowasky369/Caminitolab/releases/download/v1.0/jinndo-social.apk" },
+  { nombre: "Jinndo Social", icono: "globe", desc: "La red social de Jinndo: conecta, comparte y conversa con tu comunidad.", pausada: true, url: "https://github.com/kowasky369/Caminitolab/releases/download/v1.0/jinndo-social.apk" },
   { nombre: "BiConnect",     icono: "heart", rosa: true, desc: "App de citas para la comunidad bisexual, con match por afinidad y chat en tiempo real. Versión de pruebas.", url: "https://github.com/kowasky369/Caminitolab/releases/download/v1.0/biconnect.apk",
     extra: { texto: "Política de privacidad", href: "biconnect/privacidad.html" } }
 ];
@@ -140,12 +140,12 @@ APPS.forEach(a => {
   card.querySelector(".product-desc").textContent = a.desc;
   const acc = card.querySelector(".dl-actions");
   const b = document.createElement("a");
-  if (a.url) {
+  if (a.url && !a.pausada) {
     b.className = "btn btn-primary"; b.href = a.url; b.setAttribute("download", "");
     b.setAttribute("aria-label", "Descargar " + a.nombre);
     b.innerHTML = '<svg class="ico"><use href="#i-download"/></svg> Descargar';
   } else {
-    b.className = "btn btn-ghost"; b.setAttribute("aria-disabled", "true"); b.textContent = "Próximamente";
+    b.className = "btn btn-ghost"; b.setAttribute("aria-disabled", "true"); b.textContent = a.pausada ? "No disponible por ahora" : "Próximamente";
   }
   acc.append(b);
   if (a.extra) {
